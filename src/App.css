@@ -1,0 +1,130 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f6fb;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.product-card {
+  max-width: 760px;
+}
+
+h2 {
+  margin: 0 0 8px;
+}
+
+h3 {
+  margin: 18px 0 10px;
+}
+
+.subtext {
+  color: #666;
+  margin-bottom: 14px;
+}
+
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #cfd4db;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #fff;
+  background: #1f7aec;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.secondary {
+  background: #6b7280;
+}
+
+.danger {
+  background: #e03131;
+}
+
+.switch-text {
+  margin-top: 12px;
+  font-size: 14px;
+}
+
+.switch-text span {
+  color: #1f7aec;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.product-form {
+  margin-top: 12px;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.product-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border: 1px solid #e8ebef;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fafbfc;
+}
+
+.product-list p {
+  margin: 6px 0;
+  color: #555;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+}
+
+.message {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.error {
+  color: #d90429;
+}
+
+.success {
+  color: #2b8a3e;
+}
